@@ -14,9 +14,17 @@ public class ReelController : MonoBehaviour
     private int _centreIndex;
     private float _cellH;
     private float _topY;
+    private Vector3 _windowRestScale = Vector3.one;
+    private Coroutine _punchRoutine;
 
     public bool IsSpinning { get; private set; }
     public SymbolId CentreSymbol => _cells[_centreIndex].Current;
+
+    private void Awake()
+    {
+        if (_window != null)
+            _windowRestScale = _window.localScale;
+    }
 
     private void Start()
     {
@@ -102,7 +110,38 @@ public class ReelController : MonoBehaviour
             $"Reel mismatch on {name}: centre={CentreSymbol}, expected={target.Id}");
 
         IsSpinning = false;
+        PlayStopPunch();
         onStopped?.Invoke();
+    }
+
+    public void PlayStopPunch()
+    {
+        if (_window == null) return;
+        if (_punchRoutine != null) StopCoroutine(_punchRoutine);
+        _punchRoutine = StartCoroutine(StopPunchRoutine());
+    }
+
+    private IEnumerator StopPunchRoutine()
+    {
+        Vector3 peak = _windowRestScale * 1.055f;
+        float t = 0f;
+        while (t < 1f)
+        {
+            t = Mathf.Clamp01(t + Time.deltaTime / 0.045f);
+            _window.localScale = Vector3.Lerp(_windowRestScale, peak, t);
+            yield return null;
+        }
+
+        t = 0f;
+        while (t < 1f)
+        {
+            t = Mathf.Clamp01(t + Time.deltaTime / 0.065f);
+            _window.localScale = Vector3.Lerp(peak, _windowRestScale, t);
+            yield return null;
+        }
+
+        _window.localScale = _windowRestScale;
+        _punchRoutine = null;
     }
 
     private void RecycleBottomCell(SymbolCellView targetCell, SymbolData target, int cellsRemaining)

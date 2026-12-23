@@ -34,6 +34,7 @@ public class SlotUIController : MonoBehaviour
     [Header("FX")]
     [SerializeField] private RectTransform _leverImage;
     [SerializeField] private Image[] _paylineArrows;
+    [SerializeField] private AudioManager _audio;
 
     private Coroutine _balanceRoutine;
     private Coroutine _leverRoutine;
@@ -45,9 +46,9 @@ public class SlotUIController : MonoBehaviour
             _leverRestPos = _leverImage.anchoredPosition;
 
         if (_paytableButton != null)
-            _paytableButton.onClick.AddListener(() => _paytablePanel.SetActive(true));
+            _paytableButton.onClick.AddListener(() => { _audio?.Play("click"); _paytablePanel.SetActive(true); });
         if (_paytableCloseButton != null)
-            _paytableCloseButton.onClick.AddListener(() => _paytablePanel.SetActive(false));
+            _paytableCloseButton.onClick.AddListener(() => { _audio?.Play("click"); _paytablePanel.SetActive(false); });
 
         BuildPaytable();
         if (_paytablePanel != null)

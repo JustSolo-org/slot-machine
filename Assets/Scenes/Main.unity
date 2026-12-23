@@ -2368,6 +2368,8 @@ MonoBehaviour:
   - {fileID: 2070828430}
   - {fileID: 670121866}
   _ui: {fileID: 2034250483}
+  _audio: {fileID: 1352178427}
+  _coinBurst: {fileID: 2008487751}
 --- !u!4 &1200346274
 Transform:
   m_ObjectHideFlags: 0
@@ -2598,6 +2600,64 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1278304114}
   m_CullTransparentMesh: 1
+--- !u!1 &1352178426
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1352178428}
+  - component: {fileID: 1352178427}
+  m_Layer: 0
+  m_Name: AudioManager
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &1352178427
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1352178426}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b2194282a52607c49821e5d4d30637f0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::AudioManager
+  _clips:
+  - key: click
+    clip: {fileID: 8300000, guid: f1d0b4adee9cdee48955309f0dce0a3b, type: 3}
+  - key: spinStart
+    clip: {fileID: 8300000, guid: a6fe5e2783fbbf140b4e2b89075c4f9f, type: 3}
+  - key: stop
+    clip: {fileID: 8300000, guid: 1b7fbe6fee85f7843a313909adb5b430, type: 3}
+  - key: anticipation
+    clip: {fileID: 8300000, guid: 9723c8625a22ab84d92626112e4cf318, type: 3}
+  - key: win
+    clip: {fileID: 8300000, guid: 80e8086b0d5b76e449a50f179a6feff2, type: 3}
+  - key: deny
+    clip: {fileID: 8300000, guid: 266f9aa057cd28748865128bae1f4c24, type: 3}
+  _poolSize: 8
+--- !u!4 &1352178428
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1352178426}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1369249690
 GameObject:
   m_ObjectHideFlags: 0
@@ -4698,6 +4758,7 @@ GameObject:
   - component: {fileID: 2008487748}
   - component: {fileID: 2008487750}
   - component: {fileID: 2008487749}
+  - component: {fileID: 2008487751}
   m_Layer: 0
   m_Name: WinPanel
   m_TagString: Untagged
@@ -4765,6 +4826,23 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 2008487747}
   m_CullTransparentMesh: 1
+--- !u!114 &2008487751
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2008487747}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b86a421373daeec458623518324a8745, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CoinBurstFX
+  _coinSprite: {fileID: 21300000, guid: 37525234a5148b44786d7fea61c5609f, type: 3}
+  _poolSize: 20
+  _coinSize: 34
+  _gravity: -420
+  _lifetime: 0.85
 --- !u!1 &2025300348
 GameObject:
   m_ObjectHideFlags: 0
@@ -4982,6 +5060,7 @@ MonoBehaviour:
   _paylineArrows:
   - {fileID: 1232974469}
   - {fileID: 1709199911}
+  _audio: {fileID: 1352178427}
 --- !u!1 &2048955894
 GameObject:
   m_ObjectHideFlags: 0
@@ -5238,3 +5317,4 @@ SceneRoots:
   - {fileID: 2034250482}
   - {fileID: 947483358}
   - {fileID: 1200346274}
+  - {fileID: 1352178428}
