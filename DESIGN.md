@@ -13,8 +13,8 @@ Reference for the scene build — numbers below do not change mid-build.
 | Seven | `slot-symbol1.png` | 9 | 80× bet |
 | Wild (★, TMP cell — no sprite asset) | — | 3 | substitutes any symbol; 3× Wild pays as Seven |
 
-- Weights sum to 100. Win rate ≈ 10% of spins; Cherry three-of-a-kind ≈ (37/100)³ ≈ 5.1%.
-- Demo RTP ≈ 89%.
+- Weights sum to **96** (`34+28+22+9+3`; `WeightedRng` normalizes by the actual total). Exact Cherry (incl. Wild) = **5.72%**; any win = **11.04%** (~1 in 9.1 spins).
+- Exact Demo RTP = **100.69%** (computed over all 125 3-reel outcomes with Wild rules).
 - Wild rules: any non-Wild symbol not matching the target symbol breaks the win;
   `Wild, Wild, Wild` pays as Seven; `Cherry, Wild, Bell` does not win.
 

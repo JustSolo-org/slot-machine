@@ -4769,6 +4769,7 @@ GameObject:
   - component: {fileID: 2034250481}
   - component: {fileID: 2034250480}
   - component: {fileID: 2034250479}
+  - component: {fileID: 2034250483}
   m_Layer: 5
   m_Name: Canvas
   m_TagString: Untagged
@@ -4865,6 +4866,24 @@ RectTransform:
   m_AnchoredPosition: {x: 0, y: 0}
   m_SizeDelta: {x: 0, y: 0}
   m_Pivot: {x: 0, y: 0}
+--- !u!114 &2034250483
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2034250478}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c92de586b99ece243bde224a8a7fe598, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SlotUIController
+  _config: {fileID: 11400000, guid: 6a13e943cf7caa542a63ef9f405b6d60, type: 2}
+  _paytablePanel: {fileID: 1907424546}
+  _paytableContent: {fileID: 351499258}
+  _paytableRowPrefab: {fileID: 8673308532220923905, guid: 6e18fee8b5663434d8babcc3b6a285b8, type: 3}
+  _paytableButton: {fileID: 1810369782}
+  _paytableCloseButton: {fileID: 1017221903}
 --- !u!1 &2048955894
 GameObject:
   m_ObjectHideFlags: 0
