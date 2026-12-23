@@ -36,13 +36,15 @@ Reference for the scene build — numbers below do not change mid-build.
 ## Layout (reference 1920×1080)
 
 - CanvasScaler: Scale With Screen Size, 1920×1080, Match 0.5.
-- Machine backdrop `slot-machine4.png` 1040×795 centred at (−330, 0).
-- Measured reel windows (816×624 source): x = 229–336, 359–466, 489–596; y = 283–418.
-  In canvas: 136×172 windows (3 cells × 57px), centres (−490,−49), (−324,−49), (−159,−49).
-- WIN banner `slot_machine_Middle_box.png` (9-slice ≈40px) top-right;
-  control panel `popup.png` below it; `slot-machine1.png` is reference only
+- Machine backdrop `slot-machine4.png` 1040×795 centred at (−345, 0) (transparent window cutouts + lever rod behind bezel).
+- Measured reel windows (816×624 source, verified from `slot-machine4.png` alpha & `slot-machine5.png`): x = 229–336, 359–466, 489–596 (108px wide); y = 246–455 (210px tall).
+  In canvas (tucked 1px behind bezel frame): **140×270** windows (3 cells × **90px** exact integer height), centres inside `MachinePanel` (−160.0, −49.1), (+5.7, −49.1), (+171.4, −49.1).
+- Window backing `#DDF6F7` (sampled from `slot-machine5.png`) with subtle top/bottom drum vignette (`reel_vignette.png`).
+- Wild star icon `symbol_wild_star.png` (embedded sprite — avoids missing `★` glyph on WebGL because Bungee/Montserrat lack U+2605).
+- WIN banner `slot_machine_Middle_box.png` (9-slice ≈40px) top-right at (550, 290);
+  control panel `popup.png` below it at (550, −145); `slot-machine1.png` is reference only
   (opaque windows — never place over reels).
-- Lever: `slot-machine2.png`, pulls down ≈130px.
+- Lever: `slot-machine2.png` (1040×795, centred at (0, 0) inside `MachinePanel`, ordered **behind** `MachineImage` so the rod plunges inside the housing socket), pulls down ≈130px.
 
 ## Palette
 
