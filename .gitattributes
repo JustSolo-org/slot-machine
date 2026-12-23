@@ -1,0 +1,21 @@
+# Fortune Reels (guide CP1): plain binary handling, no Git LFS.
+# The WebGL build (<30MB) and all art are committed directly to git.
+* text=auto
+
+*.cs        text diff=csharp
+*.asset     binary
+
+# Images
+*.png       binary
+*.jpg       binary
+*.jpeg      binary
+*.gif       binary
+
+# Audio
+*.wav       binary
+*.ogg       binary
+*.mp3       binary
+
+# Fonts (raw .ttf sources; converted Font Assets in Assets/Art/Fonts stay text/YAML)
+*.ttf       binary
+*.otf       binary
