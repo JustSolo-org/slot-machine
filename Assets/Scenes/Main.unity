@@ -2333,6 +2333,56 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1017221901}
   m_CullTransparentMesh: 1
+--- !u!1 &1200346272
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1200346274}
+  - component: {fileID: 1200346273}
+  m_Layer: 0
+  m_Name: SlotMachine
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &1200346273
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1200346272}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5be318eb06f36e34782f09c58bf5f713, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SlotMachineController
+  _config: {fileID: 11400000, guid: 6a13e943cf7caa542a63ef9f405b6d60, type: 2}
+  _reels:
+  - {fileID: 1608709140}
+  - {fileID: 2070828430}
+  - {fileID: 670121866}
+  _ui: {fileID: 2034250483}
+--- !u!4 &1200346274
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1200346272}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1232974467
 GameObject:
   m_ObjectHideFlags: 0
@@ -4913,11 +4963,25 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SlotUIController
   _config: {fileID: 11400000, guid: 6a13e943cf7caa542a63ef9f405b6d60, type: 2}
+  _balanceText: {fileID: 769747000}
+  _betText: {fileID: 295336100}
+  _winText: {fileID: 1369249693}
+  _messageText: {fileID: 1278304116}
+  _spinButton: {fileID: 2048955896}
+  _betMinusButton: {fileID: 1658371094}
+  _betPlusButton: {fileID: 1899989659}
+  _maxBetButton: {fileID: 1756805152}
+  _leverButton: {fileID: 1551413241}
+  _rescueButton: {fileID: 267671539}
+  _paytableButton: {fileID: 1810369782}
+  _paytableCloseButton: {fileID: 1017221903}
   _paytablePanel: {fileID: 1907424546}
   _paytableContent: {fileID: 351499258}
   _paytableRowPrefab: {fileID: 8673308532220923905, guid: 6e18fee8b5663434d8babcc3b6a285b8, type: 3}
-  _paytableButton: {fileID: 1810369782}
-  _paytableCloseButton: {fileID: 1017221903}
+  _leverImage: {fileID: 530692568}
+  _paylineArrows:
+  - {fileID: 1232974469}
+  - {fileID: 1709199911}
 --- !u!1 &2048955894
 GameObject:
   m_ObjectHideFlags: 0
@@ -5173,3 +5237,4 @@ SceneRoots:
   - {fileID: 519420032}
   - {fileID: 2034250482}
   - {fileID: 947483358}
+  - {fileID: 1200346274}
