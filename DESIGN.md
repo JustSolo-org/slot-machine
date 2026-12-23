@@ -1,9 +1,9 @@
 # Fortune Reels — Design Lock
 
 3-reel × 3-visible-rows slot machine, centre-row payline. Unity 6.7 LTS, URP 2D, WebGL.
-Locked before CP3 scene build (guide Ch. 4) — numbers below do not change mid-build.
+Reference for the scene build — numbers below do not change mid-build.
 
-## Symbols (guide Ch. 3)
+## Symbols
 
 | Symbol | Sprite | Weight | Pays (3 of a kind) |
 |---|---|---|---|
@@ -25,7 +25,7 @@ Locked before CP3 scene build (guide Ch. 4) — numbers below do not change mid-
 - Spin refused when balance < bet. Balance < 10 → `+1000 DEMO CREDITS` rescue button
   appears, so the evaluator can never get stuck.
 
-## Reels & timing (guide Ch. 9–10)
+## Reels & timing
 
 - 3 independent reels, recycled strip of **24** cells each; centre index 12.
 - Spin durations: reel 1 = 1.15s, reel 2 = 1.75s, reel 3 = 2.35s (loops 1 / 2 / 2).
@@ -33,7 +33,7 @@ Locked before CP3 scene build (guide Ch. 4) — numbers below do not change mid-
 - **Anticipation bonus:** if reels 1–2 match (Wild counts as a match), reel 3 runs
   3.3s with glow + rising ticks.
 
-## Layout (guide Ch. 4 & 6, reference 1920×1080)
+## Layout (reference 1920×1080)
 
 - CanvasScaler: Scale With Screen Size, 1920×1080, Match 0.5.
 - Machine backdrop `slot-machine4.png` 1040×795 centred at (−330, 0).
@@ -53,8 +53,6 @@ Fonts: Bungee / Luckiest Guy (display) + Montserrat ExtraBold (numbers, from Goo
 converted via *Window → TextMeshPro → Font Asset Creator* into `Assets/Art/Fonts/`
 (never reference raw `.ttf` in TMP).
 
-## Checkpoints
+## Delivery
 
-CP1 project+folders → CP2 art import/slicing → CP3 scene → CP4a data →
-CP4 pure logic → CP5 reels → CP6 wallet/flow → CP7 audio/juice →
-CP8 WebGL build (`Build/WebGL`, Gzip + decompression fallback) → CP9 README + `v1.0`.
+WebGL build output: `Build/WebGL` (Gzip compression with decompression fallback, for any static host).

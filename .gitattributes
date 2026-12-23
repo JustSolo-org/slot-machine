@@ -1,4 +1,4 @@
-# Fortune Reels (guide CP1): plain binary handling, no Git LFS.
+# Fortune Reels: plain binary handling, no Git LFS.
 # The WebGL build (<30MB) and all art are committed directly to git.
 * text=auto
 
